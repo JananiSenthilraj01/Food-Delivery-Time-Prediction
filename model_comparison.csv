@@ -1,0 +1,4 @@
+Model,Cross_Validation_MAE
+Linear Regression,6.8051
+Random Forest,7.9398
+Gradient Boosting,7.6385

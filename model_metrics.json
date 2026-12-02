@@ -1,0 +1,9 @@
+{
+    "best_model": "Linear Regression",
+    "mae": 6.0637,
+    "mse": 80.0927,
+    "rmse": 8.9495,
+    "r2": 0.8213,
+    "training_records": 800,
+    "testing_records": 200
+}
