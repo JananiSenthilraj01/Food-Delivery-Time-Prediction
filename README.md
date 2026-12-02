@@ -62,7 +62,7 @@ streamlit run app.py
 
 ## 🌐 Live Demo
 
-[Add your deployed Streamlit app URL here]
+https://food-delivery-time-predictionutmsourcechatgptcom-eg9tvv8yjl5cb.streamlit.app/
 
 ## 📂 Repository
 
